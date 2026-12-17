@@ -1,0 +1,22 @@
+
+name: Build and Test C Project
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Compile C program
+        run: gcc -std=c99 -Wall -Wextra -pedantic main.c -o switch_simulator
+
+      - name: Run simulator
+        run: ./switch_simulator
