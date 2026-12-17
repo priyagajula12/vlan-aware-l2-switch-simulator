@@ -1,0 +1,10 @@
+
+# Compiled executable
+switch_simulator
+switch_simulator.exe
+
+# Object files
+*.o
+
+# Debug files
+*.out
